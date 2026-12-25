@@ -1,16 +1,34 @@
-## Hi there 👋
+# Howdy, I'm WildCoua78 🎸
 
-<!--
-**WildCoua78/WildCoua78** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer · Building useful little tools
 
-Here are some ideas to get you started:
+> Hi everyone! I'm a programmer who enjoys drums. Building things with Java & Kotlin. 🎸 🌙
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### On my radar
+
+- APIs
+- CLI design
+- databases
+
+### Right now
+
+- 📚 Learning Rust and Julia
+- 🧪 Exploring CSS
+
+### Fun fact
+
+- ⚡ I keep a notebook of error messages.
+
+### Things I build with
+
+- Python & FastAPI, Lua, Go & Docker, Python & Flask, Ruby, Python, Go & Rust, Scala
+
+### Quick intro
+
+- 🎯 Interested in APIs and CLI design
+- 🔭 Currently building a side project that keeps growing
+- 🌱 Learning French and Lithuanian
+
+---
+
+_The best way to predict the future is to invent it. — Alan Kay_
